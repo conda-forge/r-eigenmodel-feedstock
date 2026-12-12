@@ -3,7 +3,7 @@
 
 package:
   name: r-eigenmodel
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7714d1ac31ec422bea802963d0b4c0577711935d51896b4cdbfe6c2ae393bb89
 
 build:
-  number: 0
+  number: 1
   noarch: generic
 
   rpaths:
